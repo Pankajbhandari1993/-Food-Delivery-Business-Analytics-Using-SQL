@@ -1,0 +1,101 @@
+Restaurant_ID,City,Cuisine,Restaurant_Type,Average_Rating
+1,Pune,North Indian,Cloud Kitchen,4.2
+2,Mumbai,Cafe,Casual Dining,3.3
+3,Hyderabad,Fast Food,Casual Dining,3.9
+4,Bangalore,Desserts,Quick Service,4.4
+5,Kolkata,Desserts,Quick Service,4.5
+6,Hyderabad,North Indian,Cloud Kitchen,4.8
+7,Bangalore,Biryani,Cloud Kitchen,4.4
+8,Chennai,North Indian,Cloud Kitchen,4.7
+9,Mumbai,North Indian,Casual Dining,3.6
+10,Hyderabad,South Indian,Casual Dining,3.9
+11,Bangalore,Fast Food,Casual Dining,4.2
+12,Chennai,South Indian,Casual Dining,4.7
+13,Delhi,North Indian,Quick Service,4.1
+14,Hyderabad,Desserts,Casual Dining,3.3
+15,Chennai,Biryani,Cloud Kitchen,4.3
+16,Bangalore,South Indian,Cloud Kitchen,3.8
+17,Hyderabad,Fast Food,Cloud Kitchen,4
+18,Bangalore,North Indian,Fine Dining,4.5
+19,Delhi,Desserts,Quick Service,4.2
+20,Kolkata,Cafe,Casual Dining,3.9
+21,Chennai,Pizza,Fine Dining,3.9
+22,Kolkata,Pizza,Quick Service,4.6
+23,Kolkata,South Indian,Quick Service,4.6
+24,Mumbai,Cafe,Fine Dining,3.7
+25,Hyderabad,Fast Food,Casual Dining,4
+26,Bangalore,Pizza,Quick Service,3.6
+27,Pune,Pizza,Cloud Kitchen,4
+28,Mumbai,South Indian,Casual Dining,4.4
+29,Hyderabad,Biryani,Fine Dining,4.2
+30,Hyderabad,Cafe,Cloud Kitchen,3.3
+31,Mumbai,Desserts,Casual Dining,3.7
+32,Pune,Fast Food,Fine Dining,4.1
+33,Bangalore,Desserts,Quick Service,3.8
+34,Hyderabad,Pizza,Quick Service,3.6
+35,Delhi,Biryani,Quick Service,3.4
+36,Pune,Chinese,Casual Dining,3.5
+37,Hyderabad,Pizza,Quick Service,4.8
+38,Kolkata,Biryani,Quick Service,3.6
+39,Mumbai,Pizza,Cloud Kitchen,4.3
+40,Mumbai,Pizza,Cloud Kitchen,4.8
+41,Pune,Pizza,Casual Dining,4.2
+42,Kolkata,Cafe,Cloud Kitchen,4.6
+43,Pune,Pizza,Fine Dining,4
+44,Bangalore,Chinese,Cloud Kitchen,3.6
+45,Kolkata,Cafe,Cloud Kitchen,4.5
+46,Hyderabad,Cafe,Cloud Kitchen,4.1
+47,Chennai,North Indian,Casual Dining,3.4
+48,Pune,Pizza,Cloud Kitchen,4.8
+49,Delhi,Desserts,Casual Dining,4.4
+50,Hyderabad,Cafe,Fine Dining,3.7
+51,Pune,Desserts,Quick Service,4.1
+52,Delhi,South Indian,Casual Dining,4.2
+53,Bangalore,South Indian,Casual Dining,3.6
+54,Pune,South Indian,Casual Dining,3.2
+55,Hyderabad,Cafe,Quick Service,3.3
+56,Bangalore,Pizza,Fine Dining,3.3
+57,Mumbai,Pizza,Casual Dining,3.9
+58,Pune,Biryani,Casual Dining,4.7
+59,Kolkata,Chinese,Cloud Kitchen,3.3
+60,Kolkata,Pizza,Quick Service,3.9
+61,Hyderabad,Pizza,Fine Dining,4.7
+62,Pune,Cafe,Fine Dining,3.3
+63,Delhi,Desserts,Quick Service,4.2
+64,Delhi,South Indian,Casual Dining,4.7
+65,Kolkata,North Indian,Quick Service,4.1
+66,Kolkata,Chinese,Fine Dining,4
+67,Hyderabad,Pizza,Casual Dining,4.8
+68,Hyderabad,Cafe,Cloud Kitchen,4
+69,Hyderabad,Fast Food,Quick Service,4.3
+70,Kolkata,Chinese,Quick Service,3.9
+71,Hyderabad,Pizza,Fine Dining,4.5
+72,Pune,North Indian,Fine Dining,3.3
+73,Bangalore,Fast Food,Cloud Kitchen,4.8
+74,Hyderabad,North Indian,Fine Dining,3.9
+75,Mumbai,Fast Food,Fine Dining,4.2
+76,Kolkata,North Indian,Casual Dining,3.6
+77,Mumbai,Pizza,Fine Dining,4.6
+78,Hyderabad,South Indian,Cloud Kitchen,4.8
+79,Pune,Biryani,Casual Dining,3.7
+80,Delhi,Desserts,Cloud Kitchen,3.6
+81,Kolkata,South Indian,Fine Dining,4.7
+82,Chennai,Chinese,Fine Dining,4.7
+83,Bangalore,Pizza,Fine Dining,4.5
+84,Hyderabad,Biryani,Fine Dining,4.1
+85,Hyderabad,Biryani,Casual Dining,4.6
+86,Bangalore,Desserts,Quick Service,4.7
+87,Pune,Pizza,Cloud Kitchen,3.7
+88,Bangalore,Cafe,Casual Dining,3.9
+89,Hyderabad,Fast Food,Quick Service,4.1
+90,Pune,Desserts,Fine Dining,4.7
+91,Kolkata,Biryani,Casual Dining,4.1
+92,Mumbai,Desserts,Cloud Kitchen,3.7
+93,Hyderabad,Desserts,Fine Dining,4.8
+94,Kolkata,Chinese,Fine Dining,4.7
+95,Mumbai,Fast Food,Cloud Kitchen,4.6
+96,Hyderabad,South Indian,Fine Dining,3.2
+97,Mumbai,Desserts,Casual Dining,3.3
+98,Kolkata,Pizza,Quick Service,4.2
+99,Hyderabad,South Indian,Quick Service,4.6
+100,Kolkata,Desserts,Quick Service,4.2
